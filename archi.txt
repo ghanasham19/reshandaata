@@ -1,0 +1,12 @@
+lib/
+│
+├── core/                  # App-wide configurations (Routing, Theme, Constants, Errors)
+├── features/              # The actual features of the app
+│   ├── auth/              # Authentication & User Sessions
+│   ├── beneficiary/       # Beneficiary Management & OCR
+│   ├── stock/             # Inventory & Bill Scanning
+│   └── distribution/      # Monthly cycle tracking
+│
+├── shared/                # Reusable UI widgets and extensions (Buttons, TextFields)
+│
+└── main.dart              # The entry point of the application

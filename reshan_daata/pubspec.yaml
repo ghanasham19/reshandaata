@@ -1,0 +1,44 @@
+name: ration_saas
+description: A production-ready SaaS for PDS Ration Shop Management.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+    
+  # State Management & Dependency Injection
+  flutter_riverpod: ^2.4.9
+  riverpod_annotation: ^2.3.3
+  
+  # Navigation
+  go_router: ^13.1.0
+  
+  # Functional Programming (For Clean Architecture Error Handling)
+  fpdart: ^1.1.0
+  
+  # UI & Utilities
+  google_fonts: ^6.1.0
+  intl: ^0.20.2
+  equatable: ^2.0.5
+  firebase_core: ^4.11.0
+  firebase_auth: ^6.5.4
+  cloud_firestore: ^6.6.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+  build_runner: ^2.4.7
+  riverpod_generator: ^2.3.9
+  custom_lint: ^0.5.7
+  riverpod_lint: ^2.3.7
+
+flutter:
+  uses-material-design: true
+  # We will add asset paths here later when we add logos/fonts

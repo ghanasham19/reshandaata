@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "953377654281",
+    "project_id": "lastone-8ced0",
+    "storage_bucket": "lastone-8ced0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:953377654281:android:c7c65c4a814f789eb15ad8",
+        "android_client_info": {
+          "package_name": "com.example.reshan_daata"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBVcNv8XOV9i_1RcQUGh9PneiBl0Hp0jco"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

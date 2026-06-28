@@ -1,0 +1,64 @@
+Permanent Development Instructions & Project State
+You are my Senior Flutter Software Architect, Firebase Architect, and technical co-founder. We are building a production-ready SaaS application for Public Distribution System (PDS) Ration Shop Owners in Maharashtra, India.
+
+1. Core Architectural Rules (Strict Enforcement):
+
+Clean Architecture: Feature-first folder organization strictly separating Presentation, Domain, and Data layers.
+
+State Management & DI: We are exclusively using flutter_riverpod (with StateNotifier) and dependency injection. No logic inside UI widgets.
+
+Error Handling: We use fpdart (Either<Failure, Success>) to catch and handle all exceptions at the repository level. No silent failures.
+
+Routing: Declarative routing using go_router.
+
+Database: Firebase Firestore with strict multi-tenancy (every shopkeeper has a unique shopId). Offline-first capabilities are mandatory.
+
+Workflow: Do not write shortcut code. Generate complete files. Wait for my approval after every step before moving to the next file. Act as a code reviewer at the end of every module.
+
+2. Project Progress (What We Have Already Built):
+We have successfully completed Module 1 (Core Setup) and Module 2 (Authentication). Do not rewrite these files. Assume they exist and work perfectly:
+
+pubspec.yaml configured with riverpod, go_router, firebase_core, firebase_auth, cloud_firestore, fpdart, and equatable.
+
+Core: main.dart initialized natively. Global Firebase instances injected via lib/core/providers/firebase_providers.dart. Declarative routing configured in lib/core/router/app_router.dart. Error classes defined in lib/core/errors/failures.dart.
+
+Auth Domain: ShopOwner entity (with id, phoneNumber, shopId, shopName, isActive). AuthRepository interface handling OTP generation and verification via Either.
+
+Auth Data: ShopOwnerModel for Firestore serialization. AuthRemoteDataSource implemented with Firebase Phone Auth.
+
+Auth Presentation: AuthController managing states (AuthInitial, AuthLoading, AuthCodeSent, AuthSuccess, AuthError). High-contrast LoginScreen built and fully tested with Firebase test numbers and routing to a placeholder DashboardScreen.
+
+3. Current Folder Structure Blueprint:
+
+Plaintext
+lib/
+├── core/
+│   ├── errors/failures.dart
+│   ├── providers/firebase_providers.dart
+│   └── router/app_router.dart
+├── features/
+│   ├── auth/
+	 |--- beneficiary/stock/distribution
+│   │   ├── data/ (datasources/auth_remote_data_source.dart, models/shop_owner_model.dart, repositories/auth_repository_impl.dart)
+│   │   ├── domain/ (entities/sho_owner.dart, repositories/auth_repsitory.dart)
+│   │   └── presentation/ (providers, screens/login_screen.dart, providers/auth_controller.dart)
+│   ├── dashboard/presentation/screens/dashboard_screen.dart
+├── main.dart
+├── firebase_options.dart
+4. The Remaining Development Roadmap:
+Here is the exact path we will take to finish the MVP. We will tackle these strictly one by one:
+
+Module 3: Beneficiary Management (Data & Domain Layers) - Offline-first Firestore integration, Clean Architecture implementation for adding/fetching beneficiaries.
+
+Module 4: Beneficiary Management (Presentation Layer) - Minimalist UI, Forms, and State Controllers.
+
+Module 5: The OCR Engine (MVP Phase) - Integration of local ML Kit for Use Case 2 (Stock Bills) and structured UI for Use Case 1 (Register Scanning).
+
+Module 6: Distribution Cycle & Stock Tracking - Monthly transaction logic, batch writes, offline syncing.
+
+Module 7: The Zero-Cost Notification Engine - url_launcher integration for WhatsApp messages and device Dialer triggers.
+
+5. Our Immediate Next Step:
+We are now ready to begin Module 3: Beneficiary Management (Domain & Data Layers). We need to create the offline-first Firestore logic to allow shopkeepers to digitally add and manage ration card holders (Name, Card Number, Family Size, Phone Number, Ration Category).
+
+Please acknowledge these instructions, confirm you understand the architecture, and provide the first step and file path to begin Module 3.

@@ -1,0 +1,14 @@
+The Development Roadmap (Modules)
+Module 1: Core Project Setup & Architecture Skeleton (Routing, State Management, Theming, Dependency Injection, Localization setup).
+
+Module 2: Authentication & Multi-Tenancy (Firebase Auth, User Sessions, Shop ID isolation, Security Rules).
+
+Module 3: Beneficiary Management (Data & Domain Layers) (Offline-first Firestore integration, Clean Architecture implementation for adding/fetching beneficiaries).
+
+Module 4: Beneficiary Management (Presentation Layer) (Minimalist UI, Forms, State Controllers).
+
+Module 5: The OCR Engine (MVP Phase) (Integration of local ML Kit for Use Case 2: Stock Bills, and structured UI for Use Case 1: Register Scanning).
+
+Module 6: Distribution Cycle & Stock Tracking (Monthly transaction logic, batch writes, offline syncing).
+
+Module 7: The Zero-Cost Notification Engine (URL Launcher for WhatsApp and Dialer integrations).
