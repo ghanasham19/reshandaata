@@ -19,3 +19,8 @@ class AuthFailure extends Failure {
 class NetworkFailure extends Failure {
   const NetworkFailure(super.message);
 }
+
+/// Specific failure representation for Firestore/Database errors.
+class DatabaseFailure extends Failure {
+  const DatabaseFailure(super.message);
+}

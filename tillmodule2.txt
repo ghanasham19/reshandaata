@@ -29,7 +29,7 @@ Auth Data: ShopOwnerModel for Firestore serialization. AuthRemoteDataSource impl
 Auth Presentation: AuthController managing states (AuthInitial, AuthLoading, AuthCodeSent, AuthSuccess, AuthError). High-contrast LoginScreen built and fully tested with Firebase test numbers and routing to a placeholder DashboardScreen.
 
 3. Current Folder Structure Blueprint:
-
+look in
 Plaintext
 lib/
 ├── core/
