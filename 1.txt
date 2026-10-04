@@ -12,3 +12,5 @@ Module 5: The OCR Engine (MVP Phase) (Integration of local ML Kit for Use Case 2
 Module 6: Distribution Cycle & Stock Tracking (Monthly transaction logic, batch writes, offline syncing).
 
 Module 7: The Zero-Cost Notification Engine (URL Launcher for WhatsApp and Dialer integrations).
+
+last one
